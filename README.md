@@ -6,12 +6,19 @@
 Rust + RPoem製、DB非依存の1バイナリ完結サーバー。詳細は`CLAUDE.md`参照。
 
 https://aruaru.tokyo
+https://audiocafe.tokyo
 
 https://maid-cafe.tokyo
 https://github.com/aon-co-jp/maid-cafe-english/blob/master/README.md
 
 aruaru-db(SnowFlake+CockroachDB）
 https://github.com/aon-co-jp/aruaru-db/blob/main/README.md
+
+pl2pl
+https://github.com/aon-co-jp/pl2pl/blob/main/README.japan.md
+
+open-calendar
+https://github.com/aon-co-jp/open-calendar/blob/main/README.japan.md
 
 RPeom(RustフレームワークのPoemをリスペクト致しました。）
 https://github.com/aon-co-jp/RPoem/blob/main/README.md
